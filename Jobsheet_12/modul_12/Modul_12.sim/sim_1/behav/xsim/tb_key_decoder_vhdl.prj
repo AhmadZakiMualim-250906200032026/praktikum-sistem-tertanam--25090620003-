@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Modul_12.srcs/sources_1/imports/Downloads/key_decoder.vhd" \
+"../../../../Modul_12.srcs/sim_1/imports/Downloads/tb_key_decoder.vhd" \
+
+# Do not sort compile order
+nosort
