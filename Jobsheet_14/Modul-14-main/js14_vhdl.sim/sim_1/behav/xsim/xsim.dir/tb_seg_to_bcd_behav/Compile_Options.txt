@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_seg_to_bcd_behav" "xil_defaultlib.tb_seg_to_bcd" -log "elaborate.log" 

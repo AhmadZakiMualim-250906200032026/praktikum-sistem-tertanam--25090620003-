@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../js12_ps2/ripple_adder_n.vhd" \
+"../../../../js14_vhdl.srcs/sim_1/new/tb_adder32.vhd" \
+
+# Do not sort compile order
+nosort
